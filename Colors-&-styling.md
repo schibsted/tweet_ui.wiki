@@ -34,6 +34,7 @@ Card(
           shadows: [Shadow(color: Colors.white30)],
         ),
         clickableTextStyle: defaultClickableTextStyle.copyWith(color: Colors.white),
+        retweetInformationTextStyle: defaultRetweetInformationStyle.copyWith(color: Colors.red),
         backgroundColor: Colors.grey,
         quoteUserNameStyle: defaultQuoteUserNameStyle.copyWith(fontWeight: FontWeight.w800),
         quoteUserScreenNameStyle: defaultQuoteUserScreenNameStyle.copyWith(fontWeight: FontWeight.w100),
