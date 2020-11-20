@@ -1,4 +1,4 @@
-By default the `chewie`/`video_player` package is used to show a gif/video, but you can set the `useVideoPlayer` flag to `false` if you want to show a image placeholder provided by the Twitter API and open a video in a new page.
+By default, from version `2.4.0` the `betterplayer` package is used to show a gif/video, but you can set the `useVideoPlayer` flag to `false` if you want to show a image placeholder provided by the Twitter API and open a video in a new page.
 
 |    Variant     |                                      With video_player/chewie                                      |                                                With placeholder                                                |
 |:--------------:|:--------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------:|
